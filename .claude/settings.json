@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/home/user/inns-radar/tools/daily.sh *)",
+      "ArtifactData"
+    ]
+  }
+}
