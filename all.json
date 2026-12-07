@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-06",
+  "checkedOn": "2026-12-07",
   "items": [
     {
       "ancmId": "024760",
@@ -220,6 +220,19 @@
       "rcveStart": "2026-12-04",
       "deadline": "2027-01-05",
       "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025038&ancmPrg=ancmIng",
+      "related": false
+    },
+    {
+      "ancmId": "025097",
+      "title": "2027년도 농촌진흥청 농업과학기술 연구개발사업 신규과제 1차공모",
+      "ministry": "농촌진흥청",
+      "agency": "농촌진흥청",
+      "status": "접수예정",
+      "type": "지정공모,품목지정공모",
+      "ancmDate": "2026-12-07",
+      "rcveStart": "2026-12-07",
+      "deadline": "2027-01-05",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025097&ancmPrg=ancmPre",
       "related": false
     },
     {
