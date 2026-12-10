@@ -1,58 +1,6 @@
 {
-  "checkedOn": "2026-12-09",
+  "checkedOn": "2026-12-10",
   "items": [
-    {
-      "ancmId": "024760",
-      "title": "2027년도 1차 개인기초연구(핵심연구(유형A)) 신규과제 공모",
-      "ministry": "과학기술정보통신부",
-      "agency": "한국연구재단",
-      "status": "접수중",
-      "type": "자유공모",
-      "ancmDate": "2026-11-05",
-      "rcveStart": "2026-11-25",
-      "deadline": "2026-12-09",
-      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024760&ancmPrg=ancmIng",
-      "related": true
-    },
-    {
-      "ancmId": "024759",
-      "title": "2027년도 1차 개인기초연구(핵심연구(유형B)) 신규과제 공모",
-      "ministry": "과학기술정보통신부",
-      "agency": "한국연구재단",
-      "status": "접수중",
-      "type": "자유공모",
-      "ancmDate": "2026-11-05",
-      "rcveStart": "2026-11-25",
-      "deadline": "2026-12-09",
-      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024759&ancmPrg=ancmIng",
-      "related": true
-    },
-    {
-      "ancmId": "024758",
-      "title": "2027년도 1차 개인기초연구(핵심연구(유형C)) 신규과제 공모",
-      "ministry": "과학기술정보통신부",
-      "agency": "한국연구재단",
-      "status": "접수중",
-      "type": "자유공모",
-      "ancmDate": "2026-11-05",
-      "rcveStart": "2026-11-25",
-      "deadline": "2026-12-09",
-      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024758&ancmPrg=ancmIng",
-      "related": true
-    },
-    {
-      "ancmId": "024743",
-      "title": "2027년도 1차 개인기초연구(핵심연구(도약형)) 신규과제 공모",
-      "ministry": "과학기술정보통신부",
-      "agency": "한국연구재단",
-      "status": "접수중",
-      "type": "자유공모",
-      "ancmDate": "2026-11-05",
-      "rcveStart": "2026-11-25",
-      "deadline": "2026-12-09",
-      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024743&ancmPrg=ancmIng",
-      "related": true
-    },
     {
       "ancmId": "024761",
       "title": "2027년도 1차 개인기초연구(세종과학펠로우십(국내트랙)) 신규과제 공모",
@@ -117,19 +65,6 @@
       "deadline": "2027-01-06",
       "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025157&ancmPrg=ancmPre",
       "related": true
-    },
-    {
-      "ancmId": "025077",
-      "title": "2026년도 4차 「전력정보화 및 정책지원사업 (재생에너지 분야)」 과제 공고",
-      "ministry": "기후에너지환경부",
-      "agency": "한국에너지공단",
-      "status": "접수중",
-      "type": "지정공모",
-      "ancmDate": "2026-12-03",
-      "rcveStart": "2026-12-03",
-      "deadline": "2026-12-09",
-      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025077&ancmPrg=ancmIng",
-      "related": false
     },
     {
       "ancmId": "025137",
@@ -207,6 +142,19 @@
       "rcveStart": "2026-11-26",
       "deadline": "2026-12-11",
       "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024777&ancmPrg=ancmIng",
+      "related": false
+    },
+    {
+      "ancmId": "025237",
+      "title": "2026년도 국제협력 분야 정책연구과제 (글로벌 R&D의 지속가능성 확보를 위한 신규 사업모델 기획 연구) 공모",
+      "ministry": "과학기술정보통신부",
+      "agency": "한국연구재단",
+      "status": "접수예정",
+      "type": "자유공모",
+      "ancmDate": "2026-12-10",
+      "rcveStart": "2026-12-10",
+      "deadline": "2026-12-15",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025237&ancmPrg=ancmPre",
       "related": false
     },
     {
