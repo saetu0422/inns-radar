@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-11",
+  "checkedOn": "2026-12-12",
   "items": [
     {
       "ancmId": "025157",
@@ -15,32 +15,6 @@
       "related": true
     },
     {
-      "ancmId": "024777",
-      "title": "2027년도 리더연구 후속과제 공모",
-      "ministry": "과학기술정보통신부",
-      "agency": "한국연구재단",
-      "status": "접수중",
-      "type": "자유공모",
-      "ancmDate": "2026-11-09",
-      "rcveStart": "2026-11-26",
-      "deadline": "2026-12-11",
-      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024777&ancmPrg=ancmIng",
-      "related": false
-    },
-    {
-      "ancmId": "025237",
-      "title": "2026년도 국제협력 분야 정책연구과제 (글로벌 R&D의 지속가능성 확보를 위한 신규 사업모델 기획 연구) 공모",
-      "ministry": "과학기술정보통신부",
-      "agency": "한국연구재단",
-      "status": "접수예정",
-      "type": "자유공모",
-      "ancmDate": "2026-12-10",
-      "rcveStart": "2026-12-11",
-      "deadline": "2026-12-15",
-      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025237&ancmPrg=ancmPre",
-      "related": false
-    },
-    {
       "ancmId": "025217",
       "title": "범부처 신속대응R&D KEIT 전담 지정 과제",
       "ministry": "과학기술정보통신부",
@@ -51,6 +25,19 @@
       "rcveStart": "2026-12-08",
       "deadline": "2026-12-16",
       "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025217&ancmPrg=ancmIng",
+      "related": false
+    },
+    {
+      "ancmId": "025237",
+      "title": "2026년도 국제협력 분야 정책연구과제 (글로벌 R&D의 지속가능성 확보를 위한 신규 사업모델 기획 연구) 공모",
+      "ministry": "과학기술정보통신부",
+      "agency": "한국연구재단",
+      "status": "접수중",
+      "type": "자유공모",
+      "ancmDate": "2026-12-10",
+      "rcveStart": "2026-12-11",
+      "deadline": "2026-12-17",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025237&ancmPrg=ancmIng",
       "related": false
     },
     {
