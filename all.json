@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-13",
+  "checkedOn": "2026-12-14",
   "items": [
     {
       "ancmId": "025157",
@@ -77,6 +77,19 @@
       "rcveStart": "2026-12-07",
       "deadline": "2027-01-05",
       "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025097&ancmPrg=ancmIng",
+      "related": false
+    },
+    {
+      "ancmId": "024998",
+      "title": "test",
+      "ministry": "과학기술정보통신부",
+      "agency": "한국연구재단",
+      "status": "접수예정",
+      "type": "분야공모",
+      "ancmDate": "2026-12-14",
+      "rcveStart": "2027-01-01",
+      "deadline": "2027-01-31",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024998&ancmPrg=ancmPre",
       "related": false
     },
     {
