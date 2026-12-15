@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-14",
+  "checkedOn": "2026-12-15",
   "items": [
     {
       "ancmId": "025157",
@@ -54,19 +54,6 @@
       "related": false
     },
     {
-      "ancmId": "025038",
-      "title": "TEST",
-      "ministry": "다부처",
-      "agency": "범부처재생의료기술개발사업단",
-      "status": "접수중",
-      "type": "품목지정공모",
-      "ancmDate": "2026-12-11",
-      "rcveStart": "2026-12-04",
-      "deadline": "2027-01-05",
-      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025038&ancmPrg=ancmIng",
-      "related": false
-    },
-    {
       "ancmId": "025097",
       "title": "2027년도 농촌진흥청 농업과학기술 연구개발사업 신규과제 1차공모",
       "ministry": "농촌진흥청",
@@ -77,6 +64,19 @@
       "rcveStart": "2026-12-07",
       "deadline": "2027-01-05",
       "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025097&ancmPrg=ancmIng",
+      "related": false
+    },
+    {
+      "ancmId": "023737",
+      "title": "[2027년 제1차] 국가신약개발사업 신규지원 대상과제 통합공고",
+      "ministry": "과학기술정보통신부",
+      "agency": "재단법인 국가신약개발재단",
+      "status": "접수예정",
+      "type": "자유공모",
+      "ancmDate": "2026-12-15",
+      "rcveStart": "2027-01-02",
+      "deadline": "2027-01-14",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=023737&ancmPrg=ancmPre",
       "related": false
     },
     {
