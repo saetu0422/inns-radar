@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-15",
+  "checkedOn": "2026-12-16",
   "items": [
     {
       "ancmId": "025157",
@@ -77,6 +77,19 @@
       "rcveStart": "2027-01-02",
       "deadline": "2027-01-14",
       "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=023737&ancmPrg=ancmPre",
+      "related": false
+    },
+    {
+      "ancmId": "025377",
+      "title": "2027년도 집단연구사업(미래연구센터) 후속신규과제 신규과제 공모",
+      "ministry": "과학기술정보통신부",
+      "agency": "한국연구재단",
+      "status": "접수예정",
+      "type": "자유공모",
+      "ancmDate": "2026-12-14",
+      "rcveStart": "2027-01-07",
+      "deadline": "2027-01-15",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025377&ancmPrg=ancmPre",
       "related": false
     },
     {
