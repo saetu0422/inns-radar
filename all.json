@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-18",
+  "checkedOn": "2026-12-19",
   "items": [
     {
       "ancmId": "025157",
@@ -51,6 +51,19 @@
       "rcveStart": "2026-12-16",
       "deadline": "2027-01-08",
       "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025337&ancmPrg=ancmIng",
+      "related": false
+    },
+    {
+      "ancmId": "024957",
+      "title": "2027년 CVC대중견중소기업협력(R&D) 2단계 사업 공고 ",
+      "ministry": "산업통상부",
+      "agency": "한국산업기술진흥원",
+      "status": "접수중",
+      "type": "자유공모",
+      "ancmDate": "2026-12-18",
+      "rcveStart": "2026-12-18",
+      "deadline": "2027-01-11",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024957&ancmPrg=ancmIng",
       "related": false
     },
     {
@@ -110,12 +123,12 @@
       "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고",
       "ministry": "기후에너지환경부",
       "agency": "한국환경산업기술원",
-      "status": "접수예정",
+      "status": "접수중",
       "type": "자유공모,지정공모,품목지정공모",
       "ancmDate": "2026-12-18",
       "rcveStart": "2026-12-18",
       "deadline": "2027-02-26",
-      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025417&ancmPrg=ancmPre",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025417&ancmPrg=ancmIng",
       "related": false
     },
     {
