@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-22",
+  "checkedOn": "2026-12-23",
   "items": [
     {
       "ancmId": "025157",
@@ -142,6 +142,84 @@
       "rcveStart": "2027-01-04",
       "deadline": "2027-01-20",
       "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025257&ancmPrg=ancmPre",
+      "related": false
+    },
+    {
+      "ancmId": "025521",
+      "title": "'산림산업 작업자 안전확보 기술개발' 사업 2027년도 신규과제 선정계획 공고",
+      "ministry": "산림청",
+      "agency": "한국임업진흥원",
+      "status": "접수예정",
+      "type": "지정공모",
+      "ancmDate": "2026-12-23",
+      "rcveStart": "2026-12-23",
+      "deadline": "2027-01-22",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025521&ancmPrg=ancmPre",
+      "related": false
+    },
+    {
+      "ancmId": "025520",
+      "title": "'산림 지식재산 기반 유레카 기술개발' 사업 2027년도 신규과제 선정계획 공고",
+      "ministry": "산림청",
+      "agency": "한국임업진흥원",
+      "status": "접수예정",
+      "type": "품목지정공모",
+      "ancmDate": "2026-12-23",
+      "rcveStart": "2026-12-23",
+      "deadline": "2027-01-22",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025520&ancmPrg=ancmPre",
+      "related": false
+    },
+    {
+      "ancmId": "025519",
+      "title": "'K-방산기술 기반 스마트 산불 정밀타격 기술개발' 사업 2027년도 신규과제 선정계획 공고",
+      "ministry": "산림청",
+      "agency": "한국임업진흥원",
+      "status": "접수예정",
+      "type": "지정공모",
+      "ancmDate": "2026-12-23",
+      "rcveStart": "2026-12-23",
+      "deadline": "2027-01-22",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025519&ancmPrg=ancmPre",
+      "related": false
+    },
+    {
+      "ancmId": "025518",
+      "title": "'AI 기반 임도 설계 및 유지관리 최적화 기술개발' 사업 2027년도 신규과제 선정계획 공고",
+      "ministry": "산림청",
+      "agency": "한국임업진흥원",
+      "status": "접수예정",
+      "type": "지정공모",
+      "ancmDate": "2026-12-23",
+      "rcveStart": "2026-12-23",
+      "deadline": "2027-01-22",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025518&ancmPrg=ancmPre",
+      "related": false
+    },
+    {
+      "ancmId": "025517",
+      "title": "'AI 기반 바이오 데이터·소재 통합·활용 지원' 사업 2027년도 신규과제 선정계획 공고",
+      "ministry": "산림청",
+      "agency": "한국임업진흥원",
+      "status": "접수예정",
+      "type": "지정공모",
+      "ancmDate": "2026-12-23",
+      "rcveStart": "2026-12-23",
+      "deadline": "2027-01-22",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025517&ancmPrg=ancmPre",
+      "related": false
+    },
+    {
+      "ancmId": "025617",
+      "title": "2027년도 제1차 식품의약품안전처 출연연구개발사업 신규과제 통합 공고",
+      "ministry": "식품의약품안전처",
+      "agency": "한국보건산업진흥원",
+      "status": "접수예정",
+      "type": "지정공모",
+      "ancmDate": "2026-12-23",
+      "rcveStart": "2026-12-24",
+      "deadline": "2027-01-25",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025617&ancmPrg=ancmPre",
       "related": false
     },
     {
