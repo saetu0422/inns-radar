@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-28",
+  "checkedOn": "2026-12-29",
   "items": [
     {
       "ancmId": "025157",
@@ -12,19 +12,6 @@
       "rcveStart": "2026-12-17",
       "deadline": "2027-01-06",
       "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025157&ancmPrg=ancmIng",
-      "related": true
-    },
-    {
-      "ancmId": "025778",
-      "title": "2027년도 『공공기술기반 시장연계 창업탐색 지원사업』시행 공고",
-      "ministry": "과학기술정보통신부",
-      "agency": "과학기술사업화진흥원",
-      "status": "접수예정",
-      "type": "자유공모",
-      "ancmDate": "2026-12-23",
-      "rcveStart": "2027-01-06",
-      "deadline": "2027-01-22",
-      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025778&ancmPrg=ancmPre",
       "related": true
     },
     {
@@ -106,19 +93,6 @@
       "related": true
     },
     {
-      "ancmId": "024837",
-      "title": "2027년도 국산양자컴퓨터 그랜드제조챌린지사업",
-      "ministry": "과학기술정보통신부",
-      "agency": "한국연구재단",
-      "status": "접수중",
-      "type": "품목지정공모",
-      "ancmDate": "2026-12-04",
-      "rcveStart": "2026-12-04",
-      "deadline": "2026-12-28",
-      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024837&ancmPrg=ancmIng",
-      "related": false
-    },
-    {
       "ancmId": "025684",
       "title": "2027년 반려동물난치성질환극복기술개발사업 시행계획 공고(본연구,사업화연구)",
       "ministry": "농림축산식품부",
@@ -155,6 +129,19 @@
       "rcveStart": "2026-12-07",
       "deadline": "2027-01-05",
       "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025097&ancmPrg=ancmIng",
+      "related": false
+    },
+    {
+      "ancmId": "025878",
+      "title": "2026년도 기술사업화지원사업 「농식품 우수·융복합기술 창업활성화 지원」후속연구",
+      "ministry": "농림축산식품부",
+      "agency": "농림식품기술기획평가원",
+      "status": "접수중",
+      "type": "분야공모",
+      "ancmDate": "2026-12-28",
+      "rcveStart": "2026-12-28",
+      "deadline": "2027-01-06",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025878&ancmPrg=ancmIng",
       "related": false
     },
     {
@@ -340,6 +327,32 @@
       "related": false
     },
     {
+      "ancmId": "025857",
+      "title": "2027년도 제1차 백신실용화기술개발사업단 신규지원 대상과제 공고",
+      "ministry": "보건복지부",
+      "agency": "한국보건산업진흥원",
+      "status": "접수중",
+      "type": "품목지정공모",
+      "ancmDate": "2026-12-28",
+      "rcveStart": "2026-12-28",
+      "deadline": "2027-01-26",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025857&ancmPrg=ancmIng",
+      "related": false
+    },
+    {
+      "ancmId": "025682",
+      "title": "2027년 농업생명자원국가관리기관 운영과제",
+      "ministry": "농촌진흥청",
+      "agency": "농촌진흥청",
+      "status": "접수중",
+      "type": "지정공모",
+      "ancmDate": "2026-12-28",
+      "rcveStart": "2026-12-28",
+      "deadline": "2027-01-26",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025682&ancmPrg=ancmIng",
+      "related": false
+    },
+    {
       "ancmId": "025797",
       "title": "2027년도 치매의료기술연구개발사업 1차 신규과제 공모",
       "ministry": "과학기술정보통신부",
@@ -379,29 +392,16 @@
       "related": false
     },
     {
-      "ancmId": "025857",
-      "title": "2027년도 제1차 백신실용화기술개발사업단 신규지원 대상과제 공고",
-      "ministry": "보건복지부",
+      "ancmId": "025677",
+      "title": "2027년도 미래감염병 mRNA항체치료제 개발지원사업 신규지원 대상과제 공고",
+      "ministry": "질병관리청",
       "agency": "한국보건산업진흥원",
       "status": "접수예정",
       "type": "품목지정공모",
       "ancmDate": "2026-12-28",
-      "rcveStart": "2026-12-28",
-      "deadline": "2027-01-26",
-      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025857&ancmPrg=ancmPre",
-      "related": false
-    },
-    {
-      "ancmId": "025682",
-      "title": "2027년 농업생명자원국가관리기관 운영과제",
-      "ministry": "농촌진흥청",
-      "agency": "농촌진흥청",
-      "status": "접수예정",
-      "type": "지정공모",
-      "ancmDate": "2026-12-28",
-      "rcveStart": "2026-12-28",
-      "deadline": "2027-01-26",
-      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025682&ancmPrg=ancmPre",
+      "rcveStart": "2027-01-08",
+      "deadline": "2027-01-27",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025677&ancmPrg=ancmPre",
       "related": false
     },
     {
@@ -418,6 +418,19 @@
       "related": false
     },
     {
+      "ancmId": "025697",
+      "title": "2027년도 제1차 보건의료기술 연구개발사업 신규지원 대상과제 통합공고",
+      "ministry": "보건복지부",
+      "agency": "한국보건산업진흥원",
+      "status": "접수예정",
+      "type": "자유공모",
+      "ancmDate": "2026-12-29",
+      "rcveStart": "2027-01-08",
+      "deadline": "2027-01-29",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025697&ancmPrg=ancmPre",
+      "related": false
+    },
+    {
       "ancmId": "024998",
       "title": "test",
       "ministry": "과학기술정보통신부",
@@ -431,16 +444,42 @@
       "related": false
     },
     {
-      "ancmId": "025818",
-      "title": "2027년 신규 블루카본(갯벌, 해조류, 조하대퇴적물 등) 산정 고도화 및 활용기술 개발 사업 신규과제 선정계획 공고",
-      "ministry": "기후에너지환경부",
+      "ancmId": "025937",
+      "title": "2027년도 '해양 미세플라스틱 오염 및 생태위해성 통합 관리기술 개발사업' 신규과제 선정계획 공고",
+      "ministry": "해양수산부",
       "agency": "해양수산과학기술진흥원",
-      "status": "접수중",
+      "status": "접수예정",
       "type": "지정공모",
       "ancmDate": "2026-12-28",
-      "rcveStart": "2026-12-28",
+      "rcveStart": "2027-01-07",
       "deadline": "2027-02-01",
-      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025818&ancmPrg=ancmIng",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025937&ancmPrg=ancmPre",
+      "related": false
+    },
+    {
+      "ancmId": "025918",
+      "title": "2027년도 해양 생물독 생산 및 기능성 활용 기술개발 사업 신규과제 선정계획 공고",
+      "ministry": "해양수산부",
+      "agency": "해양수산과학기술진흥원",
+      "status": "접수예정",
+      "type": "지정공모",
+      "ancmDate": "2026-12-28",
+      "rcveStart": "2027-01-07",
+      "deadline": "2027-02-01",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025918&ancmPrg=ancmPre",
+      "related": false
+    },
+    {
+      "ancmId": "025917",
+      "title": "2027년도 「연안·하구유입 해양쓰레기 확산방지 및 통합관리 기술개발」 사업 신규과제 선정계획 공고",
+      "ministry": "해양수산부",
+      "agency": "해양수산과학기술진흥원",
+      "status": "접수예정",
+      "type": "지정공모",
+      "ancmDate": "2026-12-28",
+      "rcveStart": "2027-01-11",
+      "deadline": "2027-02-01",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025917&ancmPrg=ancmPre",
       "related": false
     },
     {
@@ -493,6 +532,19 @@
       "rcveStart": "2026-12-03",
       "deadline": "2027-02-02",
       "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024937&ancmPrg=ancmIng",
+      "related": false
+    },
+    {
+      "ancmId": "025881",
+      "title": "2027년도 북극항로 운항선 추진발전시스템의 안전환경 기술개발 및 실증사업 신규과제 선정계획 공고",
+      "ministry": "해양수산부",
+      "agency": "해양수산과학기술진흥원",
+      "status": "접수중",
+      "type": "지정공모",
+      "ancmDate": "2026-12-28",
+      "rcveStart": "2026-12-28",
+      "deadline": "2027-02-05",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025881&ancmPrg=ancmIng",
       "related": false
     },
     {
