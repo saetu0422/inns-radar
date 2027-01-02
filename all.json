@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2027-01-01",
+  "checkedOn": "2027-01-02",
   "items": [
     {
       "ancmId": "025157",
@@ -129,6 +129,19 @@
       "rcveStart": "2026-12-18",
       "deadline": "2027-01-11",
       "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024957&ancmPrg=ancmIng",
+      "related": false
+    },
+    {
+      "ancmId": "023737",
+      "title": "[2027년 제1차] 국가신약개발사업 신규지원 대상과제 통합공고",
+      "ministry": "과학기술정보통신부",
+      "agency": "재단법인 국가신약개발재단",
+      "status": "접수중",
+      "type": "자유공모",
+      "ancmDate": "2026-12-15",
+      "rcveStart": "2027-01-02",
+      "deadline": "2027-01-14",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=023737&ancmPrg=ancmIng",
       "related": false
     },
     {
